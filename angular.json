@@ -6,17 +6,21 @@
     "ngx-notifier": {
       "projectType": "library",
       "root": "projects/ngx-notifier",
-      "sourceRoot": "projects/ngx-notifier/src",
+      "sourceRoot": "projects/ngx-notifier",
       "prefix": "",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
+          "options": {
+            "tsConfig": "projects/ngx-notifier/tsconfig.lib.json",
+            "outputPath": "dist/ngx-notifier"
+          },
           "configurations": {
             "production": {
               "tsConfig": "projects/ngx-notifier/tsconfig.lib.prod.json"
             },
             "development": {
-              "tsConfig": "projects/ngx-notifier/tsconfig.lib.json"
+              "compilationMode": "full"
             }
           },
           "defaultConfiguration": "production"

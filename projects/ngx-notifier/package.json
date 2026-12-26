@@ -1,6 +1,9 @@
 {
   "name": "ngx-notifier",
   "version": "15.0.0",
+  "exports": {
+    ".": "./src/public-api.ts"
+  },
   "description": "A Simple Notification Service for Angular Applications",
   "license": "MIT",
   "repository": "https://github.com/sibiraj-s/ngx-notifier.git",
@@ -16,8 +19,5 @@
     "@angular/core": ">=22.0.0",
     "@angular/platform-browser": ">=22.0.0",
     "rxjs": "^7.8.0"
-  },
-  "dependencies": {
-    "tslib": "^2.3.1"
   }
 }
